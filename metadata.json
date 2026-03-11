@@ -1,0 +1,5 @@
+{
+  "name": "AI Document Analyzer",
+  "description": "Upload a document to be analyzed by an AI agent and download the detailed reports.",
+  "requestFramePermissions": []
+}
